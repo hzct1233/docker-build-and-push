@@ -37,6 +37,7 @@ jobs:
             if [ -z "$v" ] || [ "$v" = "null" ]; then
               echo "::error::获取上游版本失败 latest=$LATEST beta=$BETA"; exit 1
             fi
+          done
           echo "latest_version=${LATEST}" >> "$GITHUB_OUTPUT"
           echo "beta_version=${BETA}" >> "$GITHUB_OUTPUT"
           echo "latest=${LATEST}  beta=${BETA}"
